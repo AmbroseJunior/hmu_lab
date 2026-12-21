@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  redirects: () => [
+    // English is the default language.
+    { source: "/", destination: "/en", permanent: false },
+  ],
   turbopack: {
     rules: {
       "*.css": {

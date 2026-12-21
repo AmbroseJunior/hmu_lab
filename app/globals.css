@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand: #1a4859;
+  --color-brand-dark: #143947;
+  --color-menu: #004a60;
+  --color-gold: #a9915d;
+  --font-sans: var(--font-open-sans), Helvetica, Arial, sans-serif;
+  --font-title: var(--font-actor), var(--font-open-sans), Helvetica, Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
+/* Sticky bars that must not cover a section when jumping to it. */
+:root {
+  --header-height: 106px;
+  --section-bar-height: 48px;
+}
+
+@media (width >= 64rem) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --section-bar-height: 0px;
+  }
+}
+
+@media (width >= 1400px) {
+  :root {
+    --header-height: 122px;
+  }
+}
+
+html {
+  scroll-padding-top: calc(var(--header-height) + var(--section-bar-height) + 1.5rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #4e4e4e;
+  font-family: var(--font-open-sans), Helvetica, Arial, sans-serif;
 }

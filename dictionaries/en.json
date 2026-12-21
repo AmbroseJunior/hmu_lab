@@ -1,0 +1,210 @@
+{
+  "site": {
+    "title": "Human Phenotyping, Body Composition and Performance",
+    "department": "Department of Nutrition and Dietetics",
+    "university": "Hellenic Mediterranean University"
+  },
+  "pages": {
+    "overview": "Overview",
+    "labs": "Laboratories",
+    "bodyComposition": "Laboratory of Dietetics and Human Body Composition",
+    "fiveC": "Specialised Five-Compartment Body Composition Assessment",
+    "exercisePhysiology": "Exercise Physiology and Ergometry Laboratory",
+    "equipment": "Capabilities & Equipment",
+    "research": "Research",
+    "kinanthropometry": "Kinanthropometry & ISAK",
+    "publications": "Publications",
+    "education": "Education",
+    "people": "People",
+    "collaborations": "Collaborations",
+    "contact": "Contact"
+  },
+  "header": {
+    "mainMenu": "Main menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "submenu": "Submenu",
+    "switchLanguage": "Ελληνικά"
+  },
+  "footer": {
+    "sections": "Sections",
+    "about": "The Department of Nutrition and Dietetics of the Hellenic Mediterranean University offers a 4-year study program in order to prepare high-level scientists, able to meet the modern requirements of Nutrition and Dietetics.",
+    "followOn": "Follow us on",
+    "addressLines": [
+      "Tripitos area (2nd km Sitia - Palekastro), Sitia",
+      "ZIP: 723 00"
+    ],
+    "map": "Map",
+    "secretary": "Secretary",
+    "secretaryName": "Georgios Ritzakis",
+    "secretaryRole": "Head Secretary",
+    "hours": "Secretary's office hours: weekdays 11:30 - 13:30",
+    "email": "Email",
+    "phone": "Tel.",
+    "fax": "Fax",
+    "head": "Head of the Department",
+    "headName": "Dr. Vasileios Raikos",
+    "headRole": "Associate Professor"
+  },
+  "overview": {
+    "intro": "The Department has complementary laboratory facilities for the study of human body composition, morphology, energy metabolism, exercise physiology and physical performance. This joint web presence highlights two distinct laboratories without altering their scientific or organisational autonomy.",
+    "closing": "Combining morphological, metabolic and functional measurements supports research, laboratory-based education and international scientific collaboration.",
+    "sections": {
+      "about": "About",
+      "laboratories": "Our Laboratories",
+      "purpose": "Research, Education and Collaboration"
+    }
+  },
+  "labs": {
+    "intro": "Two distinct laboratories with complementary facilities, each with its own scientific and organisational autonomy.",
+    "selectedEquipment": "Selected Equipment",
+    "viewEquipment": "View all equipment",
+    "bodyComposition": {
+      "capabilitiesTitle": "Research Capabilities",
+      "capabilities": [
+        "Multicompartment body composition analysis and methodological comparisons.",
+        "Assessment of fat and fat-free mass, bone constituents and body-fluid distribution.",
+        "Anthropometry, three-dimensional morphology and ultrasound assessment of selected tissues.",
+        "Measurement of resting energy expenditure and related respiratory parameters."
+      ],
+      "focus": "The laboratory focuses on body composition assessment, the distribution of body compartments, energy metabolism and comparative evaluation of measurement methods."
+    },
+    "exercisePhysiology": {
+      "capabilitiesTitle": "Research and Educational Capabilities",
+      "capabilities": [
+        "Exercise testing and cardiorespiratory responses during physical exertion.",
+        "Assessment of physical fitness, muscle oxygenation and functional characteristics.",
+        "Laboratory training in test design, data collection and interpretation, and measurement safety."
+      ],
+      "focus": "The laboratory focuses on physiological responses to exercise, exercise testing, muscular function and physical performance."
+    },
+    "visitLab": "View laboratory",
+    "sections": {
+      "about": "About the Laboratory",
+      "aboutAll": "About the Laboratories",
+      "laboratories": "Our Laboratories"
+    }
+  },
+  "equipment": {
+    "intro": "Selected instruments and their applications, presented by responsible laboratory.",
+    "responsibleLab": "Responsible laboratory",
+    "sections": {
+      "multicompartment": "Multicompartment methods",
+      "bioelectrical": "Bioelectrical methods",
+      "morphology": "Morphology and anthropometry",
+      "metabolism": "Metabolism and supplementary measurements",
+      "ergometers": "Treadmills and cycle ergometers",
+      "cardiorespiratory": "Cardiorespiratory monitoring",
+      "functional": "Muscular and functional assessment"
+    },
+    "items": {
+      "horizon": "Dual-energy X-ray absorptiometry (DXA)",
+      "bodpod": "Air displacement plethysmography",
+      "hydroscale": "Underwater weighing system",
+      "sfb7": "Bioimpedance spectroscopy (BIS)",
+      "multiscan": "Bioimpedance spectroscopy (BIS)",
+      "mc780": "Multi-frequency segmental bioelectrical impedance analysis",
+      "quadscan": "Multi-frequency bioelectrical impedance analysis",
+      "mdd1500": "Dual-frequency bioelectrical impedance analysis",
+      "viscan": "Abdominal bioelectrical impedance analysis",
+      "fit3d": "Three-dimensional body scanning",
+      "bodymetrix": "Ultrasound assessment of selected tissues",
+      "harpenden": "Instruments for standardised anthropometry",
+      "quark": "Pulmonary function testing",
+      "fitmate": "Measurement of resting energy expenditure",
+      "actigraph": "Physical activity monitoring by accelerometry",
+      "futrex": "Near-infrared body composition assessment",
+      "treadmill": "Treadmills for exercise testing",
+      "ergomedic": "Cycle ergometers for exercise testing",
+      "fitmateExercise": "Oxygen uptake measurement during exercise",
+      "polar": "Heart-rate telemetry",
+      "moxy": "Muscle oxygenation monitoring",
+      "takei": "Handgrip strength measurement"
+    }
+  },
+  "navigation": {
+    "onThisPage": "On This Page",
+    "backToTop": "Back to top",
+    "relatedPages": "Related Pages",
+    "breadcrumb": "Breadcrumb"
+  },
+  "fiveC": {
+    "about": "The Laboratory of Dietetics and Human Body Composition combines complementary laboratory measurements and computational models to estimate five body compartments.",
+    "compartments": [
+      "Fat mass",
+      "Protein",
+      "Bone mineral",
+      "Intracellular water",
+      "Extracellular water"
+    ],
+    "method": "The individual parameters are derived from a combination of directly measured and calculated quantities.",
+    "sections": {
+      "about": "About the Assessment",
+      "compartments": "The Five Compartments",
+      "method": "How It Works"
+    }
+  },
+  "research": {
+    "intro": "Our research brings together morphological, metabolic and functional measurements across five areas, drawing on the complementary capabilities of both laboratories.",
+    "areas": {
+      "metabolic": {
+        "title": "Human Body Composition & Metabolic Phenotyping",
+        "text": "Multicompartment models, tissue distribution and energy expenditure."
+      },
+      "morphology": {
+        "title": "Functional Kinanthropometry & Human Morphology",
+        "text": "Anthropometry, 3D morphology and growth."
+      },
+      "performance": {
+        "title": "Exercise Physiology & Human Performance",
+        "text": "Cardiorespiratory and muscular function, and physical fitness."
+      },
+      "validation": {
+        "title": "Measurement Validation",
+        "text": "Method comparisons, reliability and methodological documentation."
+      },
+      "analytics": {
+        "title": "Integrated Data Analytics",
+        "text": "Integration of morphological, metabolic and functional data within joint research protocols."
+      }
+    },
+    "factors": "Nutritional status, dietary intake and lifestyle factors may be investigated as determinants or modifiers of these characteristics.",
+    "sections": {
+      "about": "Integrated Human Phenotyping",
+      "areas": "Research Areas",
+      "factors": "Nutrition and Lifestyle Factors"
+    }
+  },
+  "kinanthropometry": {
+    "intro": "Kinanthropometry is a distinct, cross-cutting scientific and educational activity that connects human morphology with body composition, growth and physical function. It is a shared activity rather than a separate laboratory.",
+    "short": "Standardised measurement of human morphology, connecting body composition, growth and physical function.",
+    "activities": [
+      "Standardised anthropometric measurements in accordance with ISAK standards.",
+      "Assessment of skinfolds, girths, lengths and breadths.",
+      "Studies of measurement reliability, repeatability and comparison with other techniques.",
+      "Training of students and researchers in anthropometry and measurement quality assurance."
+    ],
+    "isak": "References to ISAK concern the application of its standards and the expertise of certified individuals.",
+    "sections": {
+      "about": "About Kinanthropometry",
+      "activities": "What We Do",
+      "isak": "ISAK Standards"
+    }
+  },
+  "education": {
+    "intro": "The facilities of both laboratories support teaching and research training in body composition, exercise physiology and anthropometric methods.",
+    "levels": [
+      "Undergraduate laboratory teaching",
+      "Undergraduate and postgraduate dissertations",
+      "Doctoral research",
+      "Research training"
+    ],
+    "training": "Laboratory training covers test design, data collection and interpretation, and measurement safety.",
+    "isak": "Students and researchers are trained in anthropometry and measurement quality assurance. Dedicated ISAK educational activities are planned.",
+    "sections": {
+      "about": "Education and Training",
+      "levels": "Study and Research Levels",
+      "training": "Laboratory Training"
+    }
+  }
+}
